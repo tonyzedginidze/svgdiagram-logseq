@@ -1,8 +1,8 @@
 # SVG Diagram for Logseq
 
-Create Venn diagrams, charts and other diagrams locally, then insert an SVG after the selected block. Your notes and diagram content are not sent to a server.
+Browse SVG Diagram templates, restyle an example, then insert it as an SVG after the selected block. Templates and their examples load from svgdiagram.ai; your notes are not sent.
 
-Select a block and choose **SVG Diagram: Create a diagram** from the command palette, or use the **SVG Diagram** slash command. Edit the fields, review the preview, and choose **Add to note**.
+Select a block and choose **SVG Diagram: Create a diagram** from the command palette, or use the **SVG Diagram** slash command. Pick a template, adjust its title, style, font and accent, and choose **Add to note**.
 
 The marketplace release supports file-based graphs. Database graph attachment synchronization has not been verified.
 

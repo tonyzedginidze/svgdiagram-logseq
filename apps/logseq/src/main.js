@@ -1,6 +1,6 @@
 import '../vendor/logseq-sdk/src/LSPlugin.user.ts';
 import { createApp } from 'vue';
-import Maker from '../../obsidian/src/App.vue';
+import Templates from '../../obsidian/src/App.vue';
 import '../../obsidian/src/style.css';
 import '../../browser/src/style.css';
 import './style.css';
@@ -35,7 +35,7 @@ async function insert({ svg, name }) {
 
 async function main() {
   document.body.classList.add('svgdiagram-modal');
-  createApp(Maker, { makerOnly: true, target: 'Insert the SVG after the selected block', insert }).mount('#app');
+  createApp(Templates, { client: 'logseq', target: 'Insert the SVG after the selected block', insert }).mount('#app');
   logseq.App.registerCommandPalette({ key: 'svgdiagram.open', label: 'SVG Diagram: Create a diagram' }, openMaker);
   logseq.Editor.registerSlashCommand('SVG Diagram', openMaker);
   document.addEventListener('keydown', event => { if (event.key === 'Escape') logseq.hideMainUI({ restoreEditingCursor: true }); });
